@@ -66,6 +66,33 @@
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/pages.css">
+
+  <!-- Hero: fitur & footer di tengah -->
+  <style>
+    .hero__features {
+      justify-content: center;
+      justify-items: center;
+      text-align: center;
+      margin-inline: auto;
+    }
+    .hero__feature {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .hero__feature svg {
+      margin-inline: auto;
+    }
+    .hero__footer {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin-inline: auto;
+    }
+  </style>
 </head>
 <body>
   <!-- Skip Navigation -->
@@ -113,8 +140,8 @@
        ========================================================= -->
     <section class="hero" id="home">
       <div class="hero__bg">
-        <img src="/assets/daun_utama.jpg" alt="Ananami Landscape hero image" class="hero__bg-img">
-        <div class="hero__bg-overlay"></div>5
+        <img src="assets/daun_utama.jpg" alt="Lush tropical garden by Ananami Landscape" class="hero__bg-img" fetchpriority="high">
+        <div class="hero__bg-overlay"></div>
       </div>
 
       <div class="hero__content container">
@@ -235,73 +262,6 @@
     </section>
 
     <!-- =========================================================
-       SERVICES PREVIEW (dari #p4)
-       ========================================================= -->
-    <!-- =========================================================
-       PORTFOLIO PREVIEW (dari #p5-#p12)
-       ========================================================= -->
-    <section class="section portfolio-preview" id="portfolio-preview">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-header__eyebrow">Our Work</p>
-          <h2 class="section-header__title">FEATURED <span>PORTFOLIO</span></h2>
-          <div class="section-header__divider"></div>
-          <p class="section-header__subtitle">Explore our finest landscape design and construction projects</p>
-        </div>
-
-        <div class="portfolio-preview__grid">
-          <article class="portfolio-card" data-reveal>
-            <div class="portfolio-card__image">
-              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Private Villa Lombok" loading="lazy">
-              <div class="portfolio-card__overlay">
-                <span class="portfolio-card__number">01</span>
-                <h3>PRIVATE VILLA</h3>
-                <p>LOMBOK, INDONESIA</p>
-              </div>
-            </div>
-          </article>
-
-          <article class="portfolio-card" data-reveal>
-            <div class="portfolio-card__image">
-              <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Taman Villa Bali" loading="lazy">
-              <div class="portfolio-card__overlay">
-                <span class="portfolio-card__number">02</span>
-                <h3>TAMAN VILLA</h3>
-                <p>CIPUTRA RESORT BALI</p>
-              </div>
-            </div>
-          </article>
-
-          <article class="portfolio-card" data-reveal>
-            <div class="portfolio-card__image">
-              <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=85" alt="Private House Bali" loading="lazy">
-              <div class="portfolio-card__overlay">
-                <span class="portfolio-card__number">03</span>
-                <h3>PRIVATE HOUSE</h3>
-                <p>BALI</p>
-              </div>
-            </div>
-          </article>
-
-          <article class="portfolio-card" data-reveal>
-            <div class="portfolio-card__image">
-              <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="Design Tabanan" loading="lazy">
-              <div class="portfolio-card__overlay">
-                <span class="portfolio-card__number">04</span>
-                <h3>LANDSCAPE DESIGN</h3>
-                <p>TABANAN, BALI</p>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div class="portfolio-preview__cta" data-reveal>
-          <a href="portfolio.html" class="btn btn--primary">View Full Portfolio</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
        CTA SECTION
        ========================================================= -->
     <section class="section cta-section" id="cta">
@@ -328,9 +288,9 @@
         <div class="site-footer__logo">ANANAMI <span>LANDSCAPE</span></div>
         <p class="site-footer__tagline">Greener Spaces, Brighter Lives. Design, build, and maintain outdoor spaces that inspire.</p>
         <div class="site-footer__social">
-          <a href="https://instagram.com/ananamilandscape" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://instagram.com/ananamilandscape" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
           <a href="mailto:ananamilandscape@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-          <a href="https://wa.me/6281338873332" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://wa.me/6281338873332" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
       </div>
 
