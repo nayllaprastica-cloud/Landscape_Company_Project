@@ -840,7 +840,7 @@
   background: rgba(0, 0, 0, 0.6);
   backdrop-filter: blur(4px);
   border: 1px solid var(--line-lime-strong);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -1023,7 +1023,7 @@
   padding: var(--space-xs) var(--space-sm);
   background: rgba(209, 234, 75, 0.15);
   border: 1px solid var(--line-lime-strong);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   font-size: 0.6rem;
   font-weight: 600;
   letter-spacing: 0.1em;
