@@ -840,7 +840,7 @@
   background: rgba(0, 0, 0, 0.6);
   backdrop-filter: blur(4px);
   border: 1px solid var(--line-lime-strong);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -1023,7 +1023,7 @@
   padding: var(--space-xs) var(--space-sm);
   background: rgba(209, 234, 75, 0.15);
   border: 1px solid var(--line-lime-strong);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   font-size: 0.6rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -1363,7 +1363,7 @@
   gap: 12px;
   padding: 16px 28px;
   border: 1px solid var(--line);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-md);
   font-size: 0.95rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -1551,9 +1551,11 @@
 }
 
 .photo-card__media img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
